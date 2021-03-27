@@ -1,0 +1,1 @@
+Cow is cool [Home](home)
